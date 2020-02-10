@@ -1,1 +1,10 @@
-Welcome to the aerospace wiki!
+# MPLAB® Harmony 3 Aerospace Solutions
+
+MPLAB® Harmony 3 is an extension of the MPLAB® ecosystem for creating embedded firmware solutions for Microchip 32-bit SAM and PIC microcontroller and microprocessor devices.  Refer to the following links for more information.
+ - [Microchip 32-bit MCUs](https://www.microchip.com/design-centers/32-bit)
+ - [Microchip 32-bit MPUs](https://www.microchip.com/design-centers/32-bit-mpus)
+ - [Microchip MPLAB® X IDE](https://www.microchip.com/mplab/mplab-x-ide)
+ - [Microchip MPLAB® Harmony](https://www.microchip.com/harmony)
+ - [Microchip MPLAB® Harmony Pages](https://microchip-mplab-harmony.github.io/)
+
+This repository contains MPLAB® Harmony configurations and applications for Aerospace Solutions based on SAM RH71.
